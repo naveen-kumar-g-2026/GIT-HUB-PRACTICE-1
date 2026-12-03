@@ -1,2 +1,7 @@
 naveen-kumar-g-2026
 naveenkumar.digital29@gmail.com
+
+Java developer with strong foundations in Java 17, OOP, SQL, and REST APIs. Built academic and internship applications using Spring Boot and Git while writing unit tests with JUnit. Focused on clean code, fast learning, and reliable backend delivery.
+
+
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
